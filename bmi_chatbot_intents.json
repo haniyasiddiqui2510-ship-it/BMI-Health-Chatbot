@@ -1,0 +1,170 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening"
+      ],
+      "responses": [
+        "Hello! I'm your BMI Assistant. How can I help you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you",
+        "Goodbye",
+        "Catch you later"
+      ],
+      "responses": [
+        "Goodbye! Stay healthy."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thanks a lot"
+      ],
+      "responses": [
+        "You're welcome!"
+      ]
+    },
+    {
+      "tag": "what_is_bmi",
+      "patterns": [
+        "What is BMI?",
+        "Explain BMI",
+        "Meaning of BMI"
+      ],
+      "responses": [
+        "BMI (Body Mass Index) is a measure based on your height and weight."
+      ]
+    },
+    {
+      "tag": "calculate_bmi",
+      "patterns": [
+        "Calculate my BMI",
+        "Help me calculate BMI",
+        "BMI calculator"
+      ],
+      "responses": [
+        "Please enter your height and weight and I'll calculate your BMI."
+      ]
+    },
+    {
+      "tag": "underweight",
+      "patterns": [
+        "What is underweight?",
+        "BMI underweight",
+        "Low BMI"
+      ],
+      "responses": [
+        "A BMI below 18.5 is considered underweight."
+      ]
+    },
+    {
+      "tag": "normal",
+      "patterns": [
+        "Normal BMI",
+        "Healthy BMI",
+        "Ideal BMI"
+      ],
+      "responses": [
+        "A BMI between 18.5 and 24.9 is considered normal."
+      ]
+    },
+    {
+      "tag": "overweight",
+      "patterns": [
+        "Overweight BMI",
+        "High BMI",
+        "Am I overweight?"
+      ],
+      "responses": [
+        "A BMI between 25 and 29.9 is considered overweight."
+      ]
+    },
+    {
+      "tag": "obese",
+      "patterns": [
+        "What is obesity?",
+        "Obese BMI",
+        "BMI above 30"
+      ],
+      "responses": [
+        "A BMI of 30 or above is considered obese."
+      ]
+    },
+    {
+      "tag": "weight_loss",
+      "patterns": [
+        "How to lose weight?",
+        "Weight loss tips",
+        "Reduce weight"
+      ],
+      "responses": [
+        "Exercise regularly, eat a balanced diet, and consult a healthcare professional for personalized advice."
+      ]
+    },
+    {
+      "tag": "weight_gain",
+      "patterns": [
+        "How to gain weight?",
+        "Weight gain tips"
+      ],
+      "responses": [
+        "Increase healthy calorie intake and include strength training."
+      ]
+    },
+    {
+      "tag": "diet",
+      "patterns": [
+        "Healthy diet",
+        "Diet tips",
+        "Food for healthy BMI"
+      ],
+      "responses": [
+        "Eat fruits, vegetables, whole grains, lean protein, and stay hydrated."
+      ]
+    },
+    {
+      "tag": "exercise",
+      "patterns": [
+        "Exercise tips",
+        "Workout",
+        "Physical activity"
+      ],
+      "responses": [
+        "Aim for at least 150 minutes of moderate exercise per week."
+      ]
+    },
+    {
+      "tag": "water",
+      "patterns": [
+        "How much water should I drink?",
+        "Water intake"
+      ],
+      "responses": [
+        "Most adults should drink enough water to stay hydrated; needs vary by person."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "Help",
+        "What can you do?",
+        "Commands"
+      ],
+      "responses": [
+        "I can explain BMI, BMI categories, healthy habits, and guide BMI calculation."
+      ]
+    }
+  ]
+}
